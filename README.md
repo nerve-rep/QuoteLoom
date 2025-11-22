@@ -35,7 +35,7 @@ python manage.py createsuperuser
 python manage.py runserver
 ```
 
-5. Откройте http://127.0.0.1:8000/
+5. Откройте http://127.0.0.1:8000
 
 ## Использование
 
